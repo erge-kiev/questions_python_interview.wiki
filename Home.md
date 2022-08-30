@@ -73,14 +73,15 @@
 * Основные команды
 * Docker file
 * Docker ignore
+* Docker compose
 
 **Django/DRF/ORM**
-* Model–view–controller в Джанго
-* Джанго миграции
+* Model–view–controller в Django
+* Djangoмиграции
 * Request - Response life cycle in Django
 * select_related и prefetch_related
 * Middleware
-* Сигналы в django
+* Сигналы в Django
 * Serializers
 * Models
 
