@@ -1,6 +1,89 @@
-* Computer Science
-* Python
-* DB
-* GIT
-* Docker
-* DJANGO/DRF
+* Computer Science/Web
+1. Python
+1. ООП 
+1. DB
+1. GIT
+1. Docker
+1. Django/DRF
+
+
+**Computer Science/Web**
+* Разница между интерпретируемымы и компилируемым языками
+* Сложность алгоритмов
+* Структура HTTP запроса и ответа
+* HTTP статусы код
+* HTTP запросы
+* Редис, основные команды в CLI
+* DRY KISS SOLID
+
+**Python**
+* Типы данных в Python
+* Строгая динамическая типизация
+* Что такое PEP 8?
+* локальные и глобальные переменные
+* *args, **kwargs
+* cope, deep copy
+* Контекстные менеджеры
+* lambda
+* Декораторы
+* Итераторы, итерируемые объеты
+* Генераторы
+* Память в Python и garbage collector
+* dict comprehension, list comprehension, set comprehension
+* zip map filter
+* help() и dir()
+* распаковка 
+
+**ООП**
+* ООП, основные парадигмы + применительно к Python
+* Class
+* Абстрактные классы
+* Метаклассы
+* Что такое _init_
+* Что такое _new_
+* Что такое self
+* @classmethod и @staticmethod
+* Наследование 
+* MRO
+
+**DB**
+* Типы БД 
+* Типы связей (one to one, one to many, many to many)
+* Как реализовуется  many to many
+* Нормализация
+* Денормализация
+* Джойны
+* Индексы
+* Селекты
+* Вложенные селекты
+* Транзакции
+* Уровни изоляции транзакций
+
+**GIT**
+* Команды основные
+* Работа с ветками
+* Типы слияний
+
+**Docker**
+* Что это такое Docker
+* Чем отличается от ВМ
+* Docker image
+* Docker container
+* Docker volume
+* Основные команды
+* Docker file
+* Docker ignore
+
+**Django/DRF/ORM**
+* Model–view–controller в Джанго
+* Джанго миграции
+* Request - Response life cycle in Django
+* select_related и prefetch_related
+* Middleware
+* Сигналы в django
+* Serializers
+* Models
+
+
+
+
