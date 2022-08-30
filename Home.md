@@ -1,4 +1,4 @@
-* Computer Science/Web
+1. Computer Science/Web
 1. Python
 1. ООП 
 1. DB
