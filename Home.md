@@ -32,8 +32,8 @@
 * dict comprehension, list comprehension, set comprehension
 * zip map filter
 * help() и dir()
-*  __slots__
-* __dict__ 
+*  __ slots __
+* __ dict __ 
 * распаковка 
 
 **ООП**
