@@ -77,7 +77,7 @@
 
 **Django/DRF/ORM**
 * Model–view–controller в Django
-* Djangoмиграции
+* Django миграции
 * Request - Response life cycle in Django
 * select_related и prefetch_related
 * Middleware
