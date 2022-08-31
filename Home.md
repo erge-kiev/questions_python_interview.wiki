@@ -23,7 +23,7 @@
 * локальные и глобальные переменные
 * *args, **kwargs
 * cope, deep copy
-* Контекстные менеджеры
+* Контекстный менеджер
 * lambda
 * Декораторы
 * Итераторы, итерируемые объеты
@@ -32,6 +32,8 @@
 * dict comprehension, list comprehension, set comprehension
 * zip map filter
 * help() и dir()
+*  __slots__
+* __dict__ 
 * распаковка 
 
 **ООП**
@@ -45,6 +47,7 @@
 * @classmethod и @staticmethod
 * Наследование 
 * MRO
+* Dunder (magic) methods
 
 **DB**
 * Типы БД 
