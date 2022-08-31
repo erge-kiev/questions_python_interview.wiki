@@ -83,6 +83,7 @@
 * Middleware
 * Сигналы в Django
 * Serializers
+* Nested Serializers
 * Models
 
 
