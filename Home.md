@@ -83,6 +83,7 @@
 * Django миграции
 * Request - Response life cycle in Django
 * select_related и prefetch_related
+* Manager (ORM)
 * Middleware
 * Сигналы в Django
 * Serializers
