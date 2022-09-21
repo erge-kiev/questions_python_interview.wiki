@@ -16,6 +16,9 @@
 * HTTP запросы
 * Редис, основные команды в CLI
 * DRY KISS SOLID
+* ACID 
+https://habr.com/ru/post/555920/
+***
 
 ***
 
